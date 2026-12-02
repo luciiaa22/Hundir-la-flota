@@ -98,7 +98,7 @@ public class Barco {
     }
 
 
-    //TODO 2: tocado(numBarco, nombreJugador): Si le quedan vidas, pierde una y muestra por pantalla que ha sido tocado tal y cómo se muestra en el
+    //TODO 2: tocado(numBarco, nombreJugador): Si le quedan vidas, pierde una y muestra por pantalla que ha sido tocado tal y cómo se muestra en el ejemplo. En caso de quedarse sin vida, deberá invocar al método hundido().
     public boolean tocado(int numBarco, String nombreJugador) {
         if (vidas != 0) {
             vidas --;
@@ -108,18 +108,13 @@ public class Barco {
         return true;
     }
 
+    //TODO 3: hundido(): Muestra un mensaje tal y cómo se muestra en el ejemplo indicando que el barco ha sido hundido.
     private void hundido() {
         System.out.println("¡y hundido!");
     }
 
     @Override
     public String toString() {
-        return this.color + "Barco{" +
-                "fila: \"" + fila + "\"" +
-                ", columna: \"" + columna + "\"" +
-                ", esVertical: \"" + vertical + "\"" +
-                ", longitud: \"" + longitud + "\"" +
-                ", vidas: \"" + vidas + "\"" +
-                '}' + Util.RESET;
+        return String.format("%s[%d,%d] en %s MIDE %d y tien %d VIDAS%s", color, fila, columna, vertical?"VERTICAL":"HORIZONTAL", longitud, vidas, Util.RESET);
     }
 }
