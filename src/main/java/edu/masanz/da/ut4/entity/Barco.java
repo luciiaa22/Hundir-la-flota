@@ -108,11 +108,14 @@ public class Barco {
         return true;
     }
 
+
     //TODO 3: hundido(): Muestra un mensaje tal y cómo se muestra en el ejemplo indicando que el barco ha sido hundido.
     private void hundido() {
         System.out.println("¡y hundido!");
     }
 
+
+    //TODO 4:  toString(): Devuelve una representación textual del barco, mostrando su posición, orientación, longitud y vidas restantes, tal y cómo se muestra en el ejemplo.
     @Override
     public String toString() {
         return String.format("%s[%d,%d] en %s MIDE %d y tien %d VIDAS%s", color, fila, columna, vertical?"VERTICAL":"HORIZONTAL", longitud, vidas, Util.RESET);
